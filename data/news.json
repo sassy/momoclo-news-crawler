@@ -1,6 +1,11 @@
 {
-    "updated": "2026/11/30",
+    "updated": "2026/12/01",
     "news": [
+        {
+            "date": "2026/12/01",
+            "title": "＜当日のしおり＞12/3(木)札幌公演「ももクリDelivery」",
+            "url": "https://www.momoclo.net/archives/news/261201_01"
+        },
         {
             "date": "2026/11/30",
             "title": "高城れにインタビュー掲載！「MONTHLY AE」11月号",
@@ -45,11 +50,6 @@
             "date": "2026/11/27",
             "title": "ももいろクローバーＺ 日めくりカレンダー2027 通販開始決定",
             "url": "https://www.momoclo.net/archives/news/261127_02"
-        },
-        {
-            "date": "2026/11/27",
-            "title": "＜AEイベント開催決定！AE先行受付中～12/1(火)23:59まで＞「2026年度 ANGEL EYES総会」",
-            "url": "https://www.momoclo.net/archives/news/261127_01"
         }
     ]
 }
