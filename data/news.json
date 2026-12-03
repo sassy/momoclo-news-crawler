@@ -1,6 +1,11 @@
 {
-    "updated": "2026/12/01",
+    "updated": "2026/12/03",
     "news": [
+        {
+            "date": "2026/12/02",
+            "title": "＜ももいろクローバーZ × ナルミヤキャラクターズ＞オリジナルラベル缶が全国の専用自販機で発売決定！",
+            "url": "https://www.momoclo.net/archives/news/261202_01"
+        },
         {
             "date": "2026/12/01",
             "title": "＜当日のしおり＞12/3(木)札幌公演「ももクリDelivery」",
@@ -45,11 +50,6 @@
             "date": "2026/11/27",
             "title": "【Movie】「ライブその後に」 2026.11.27「ももクリDelivery 」福岡公演",
             "url": "https://www.momoclo.net/archives/news/261127_03"
-        },
-        {
-            "date": "2026/11/27",
-            "title": "ももいろクローバーＺ 日めくりカレンダー2027 通販開始決定",
-            "url": "https://www.momoclo.net/archives/news/261127_02"
         }
     ]
 }
