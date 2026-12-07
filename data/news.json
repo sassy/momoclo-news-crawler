@@ -1,6 +1,11 @@
 {
-    "updated": "2026/12/06",
+    "updated": "2026/12/07",
     "news": [
+        {
+            "date": "2026/12/07",
+            "title": "＜スケジュール＞12/7(月)～12/13(日)",
+            "url": "https://www.momoclo.net/archives/news/261207_01"
+        },
         {
             "date": "2026/12/05",
             "title": "【高城れに】1/9(土)開催 NTTジャパンラグビー「横浜キヤノンイーグルス vs ヤマハ静岡ブルーレヴズ戦」の応援ゲストに決定しました！",
@@ -45,11 +50,6 @@
             "date": "2026/11/30",
             "title": "ももクリDelivery 12/3（木）＠Zepp Sapporo 当日物販整理券のご案内",
             "url": "https://www.momoclo.net/archives/news/261130_03"
-        },
-        {
-            "date": "2026/11/30",
-            "title": "【11/30(月)情報更新！】【ファンクラブ】「ももクリDelivery」12/3(木)札幌公演ファンクラブブース情報！",
-            "url": "https://www.momoclo.net/archives/news/261024_01"
         }
     ]
 }
