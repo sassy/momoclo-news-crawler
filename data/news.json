@@ -1,6 +1,11 @@
 {
-    "updated": "2026/12/29",
+    "updated": "2026/12/30",
     "news": [
+        {
+            "date": "2026/12/30",
+            "title": "＜当日のしおり＞「第10回 ももいろ歌合戦」ご来場者向け",
+            "url": "https://www.momoclo.net/archives/news/261230_01"
+        },
         {
             "date": "2026/12/28",
             "title": "【第10回ももいろ歌合戦】外周出店ブースご案内",
@@ -45,11 +50,6 @@
             "date": "2026/12/25",
             "title": "玉井詩織 2026年マンスリー企画『with SHIORI』第12弾公開!!",
             "url": "https://www.momoclo.net/archives/news/261225_06"
-        },
-        {
-            "date": "2026/12/25",
-            "title": "＜2027/1/23（土）開催開催！＞「マー君ROOM2027」へのゲスト出演決定！",
-            "url": "https://www.momoclo.net/archives/news/261225_05"
         }
     ]
 }
